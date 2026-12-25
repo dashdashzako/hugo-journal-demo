@@ -1,5 +1,5 @@
 baseURL = "https://dashdashzako.github.io/hugo-journal-demo/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Hugo Journal Theme Showcase"
 theme = "journal"
 disableKinds = ["section", "taxonomy", "term", "RSS"]
